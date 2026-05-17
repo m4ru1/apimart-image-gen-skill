@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "currency": "USD",
+    "unit": "per_image",
+    "source": "https://apimart.ai/model",
+    "docs": "https://docs.apimart.ai/en",
+    "last_updated": "2026-04-28",
+    "comment": "Edit this file when APIMart changes prices. Models with 'verified: false' are reasonable estimates — check the source URL before high-volume use."
+  },
+  "default_model": "nano-banana-pro",
+  "confirmation_threshold_usd": 0.10,
+  "models": {
+    "nano-banana": {
+      "api_id": "gemini-2.5-flash-image-preview",
+      "aliases": ["gemini-2.5-flash-image", "gemini-2-5-flash-image"],
+      "price": 0.0125,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": true,
+      "notes": "Gemini 2.5 Flash Image. Cheapest, fastest. Best for high-volume work, social posts, thumbnails."
+    },
+    "nano-banana-pro": {
+      "api_id": "gemini-3-pro-image-preview",
+      "aliases": ["gemini-3-pro-image", "nanobanana-pro"],
+      "price": 0.04,
+      "resolution_overrides": {
+        "4K": 0.05
+      },
+      "supports_resolution": true,
+      "verified": true,
+      "notes": "Gemini 3 Pro Image. Native 4K, multi-step planning, world knowledge. Best general-purpose default."
+    },
+    "nano-banana-2": {
+      "api_id": "gemini-3.1-flash-image-preview",
+      "aliases": ["gemini-3.1-flash-image"],
+      "price": 0.025,
+      "resolution_overrides": {
+        "4K": 0.04
+      },
+      "supports_resolution": true,
+      "verified": false,
+      "notes": "Gemini 3.1 Flash Image. Pro-level quality at Flash speed. ESTIMATE — verify."
+    },
+    "gpt-image-1": {
+      "api_id": "gpt-image-1",
+      "aliases": ["gpt-image-1.5"],
+      "price": 0.04,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "OpenAI gpt-image-1 / 1.5. ESTIMATE — verify on apimart.ai/model."
+    },
+    "gpt-image-2": {
+      "api_id": "gpt-image-2",
+      "aliases": [],
+      "price": 0.05,
+      "resolution_overrides": {
+        "4K": 0.07
+      },
+      "supports_resolution": true,
+      "verified": false,
+      "notes": "OpenAI gpt-image-2. Near-perfect text rendering, native 4K. ESTIMATE — verify."
+    },
+    "imagen-4": {
+      "api_id": "imagen-4.0",
+      "aliases": ["imagen-4-0"],
+      "price": 0.04,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Google Imagen 4.0. ESTIMATE — verify."
+    },
+    "seedream-4": {
+      "api_id": "seedream-4.0",
+      "aliases": ["seedream-4-0"],
+      "price": 0.03,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Bytedance Seedream 4.0. ESTIMATE — verify."
+    },
+    "seedream-4-5": {
+      "api_id": "seedream-4.5",
+      "aliases": ["seedream-4_5"],
+      "price": 0.035,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Bytedance Seedream 4.5. ESTIMATE — verify."
+    },
+    "seedream-5-lite": {
+      "api_id": "seedream-5.0-lite",
+      "aliases": ["seedream-5-0-lite"],
+      "price": 0.02,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Bytedance Seedream 5.0 Lite. Good budget option. ESTIMATE — verify."
+    },
+    "qwen-image-2": {
+      "api_id": "qwen-image-2.0",
+      "aliases": ["qwen-image-2-0"],
+      "price": 0.02,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Qwen Image 2.0. Strong at clear text rendering, posters, signs. ESTIMATE — verify."
+    },
+    "z-image-turbo": {
+      "api_id": "z-image-turbo",
+      "aliases": [],
+      "price": 0.01,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Z-Image Turbo. Fastest / cheapest. ESTIMATE — verify."
+    },
+    "grok-imagine": {
+      "api_id": "grok-imagine-1.0",
+      "aliases": ["grok-imagine-1-0"],
+      "price": 0.04,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "xAI Grok Imagine 1.0. Distinct stylistic flavor. ESTIMATE — verify."
+    },
+    "wan-2-7-image": {
+      "api_id": "wan2.7-image",
+      "aliases": ["wan-2.7-image"],
+      "price": 0.02,
+      "resolution_overrides": {},
+      "supports_resolution": false,
+      "verified": false,
+      "notes": "Alibaba Wan 2.7 Image. ESTIMATE — verify."
+    }
+  }
+}
